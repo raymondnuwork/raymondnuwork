@@ -19,7 +19,7 @@
 
 - 🎓 **BSc Information Technology Management** — University of Professional Studies, Accra (UPSA)
 - 💼 Former **IT Intern** at Ghana Irrigation Development Authority (GIDA)
-- 🏗️ Founder of **Nuwork Labs** — websites & apps for businesses, brands and individuals
+- 🏗️ Founder of **Nuwork Digital Solutions** — websites & apps for businesses, brands and individuals
 - 🎨 I love **visual-first websites**: 3D feel, animations, rich imagery — a page should tell a story before you read a word
 - 🚀 Currently building sites for a pharmacy, a laundry service, a fashion brand and a national tech event
 - 🤝 **Open to freelance projects** — let's build something for your business
