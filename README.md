@@ -18,10 +18,11 @@
 ## 👋🏾 About Me
 
 - 🎓 **BSc Information Technology Management** — University of Professional Studies, Accra (UPSA)
+- 🏢 Currently at the **National Information Technology Agency (NITA)**, Ghana
 - 💼 Former **IT Intern** at Ghana Irrigation Development Authority (GIDA)
 - 🏗️ Founder of **Nuwork Digital Solutions** — websites & apps for businesses, brands and individuals
 - 🎨 I love **visual-first websites**: 3D feel, animations, rich imagery — a page should tell a story before you read a word
-- 🚀 Currently building sites for a pharmacy, a laundry service, a fashion brand and a national tech event
+- 🚀 Currently building sites for a pharmacy, a laundry service and a fashion brand
 - 🤝 **Open to freelance projects** — let's build something for your business
 
 ---
@@ -37,6 +38,63 @@
 
 **Backend & CMS**
 <br/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/Payload_CMS-000000?style=for-the-badge&logo=payloadcms&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+**Tools**
+<br/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white" />
+<img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+
+---
+
+## 🚧 What I'm Building
+
+| Project | What it does | Stack |
+|---|---|---|
+| 💊 **[Emiren Pharmacy](https://emirenpharmacy.com)** 🟢 Live | Online pharmacy with a drug catalogue, admin dashboard and an AI chatbot that answers drug/symptom questions and hands off to a pharmacist | Laravel · Filament · MySQL |
+| 🧺 **Qwesi Yhung Laundry** | Delivery laundry service with price list, live order tracking (washing → drying → pressing → ready) and scheduled plans for hotels & restaurants | Laravel · MySQL |
+| 👗 **Serene Style** | Online fashion store with a soft, story-driven design, product variants and checkout | Laravel · MySQL |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raymondnuwork&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raymondnuwork&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=raymondnuwork&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=raymondnuwork&theme=tokyonight&no-frame=true&row=2&column=6" />
+</p>
+
+---
+
+## ✍🏾 Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
+</p>
+
+<p align="center"><i>Thanks for stopping by! Need a website for your business? My inbox is open. 🚀</i></p>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
 <img src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=white" />
